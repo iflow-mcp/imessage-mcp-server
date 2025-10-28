@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"imessage-mcp-server\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/imessage-mcp-server\"],\"values\":{}}}}"
+}
